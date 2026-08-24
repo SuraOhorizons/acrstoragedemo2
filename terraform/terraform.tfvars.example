@@ -1,0 +1,9 @@
+# Copiar este archivo a terraform.tfvars y ajustar según el ambiente.
+
+environment         = "dev"
+resource_group_name = "RG-PRY-SURA-PLF-ENGINEERING"
+
+tags = {
+  project = "acrstoragedemo2"
+  owner   = "group:default/platform-engineering"
+}
